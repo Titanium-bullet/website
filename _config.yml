@@ -103,4 +103,4 @@ theme: async
 deploy:
   type: git
   repo: https://github.com/Titanium-bullet/titanium-bullet.github.io
-  branch: main
+  branch: gh-pages
