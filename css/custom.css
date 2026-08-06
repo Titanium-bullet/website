@@ -1,0 +1,58 @@
+/* Sidebar info block — icon-led clean lines (no redundant captions) */
+.trm-sidebar .trm-table li {
+  display: block;
+  margin-bottom: 12px;
+}
+
+.trm-sidebar .trm-table li:last-child {
+  margin-bottom: 0;
+}
+
+/* drop the Residence: / Education: caption */
+.trm-sidebar .trm-table li > .trm-label:not(.trm-label-light) {
+  display: none;
+}
+
+/* the value line */
+.trm-sidebar .trm-table .trm-label.trm-label-light {
+  text-transform: none;
+  letter-spacing: 0.2px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.trm-sidebar .trm-table .trm-label.trm-label-light i {
+  color: var(--primary, #afb42b);
+  font-size: 12px;
+  line-height: 1.6;
+  width: 14px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* Projects / archive timeline — drop the date + time row */
+.trm-timeline .trm-text-sm.trm-accent-color {
+  display: none;
+}
+
+/* Home post cards — drop the date + time row (and its divider) */
+.trm-blog-card .trm-card-descr > .trm-card-data,
+.trm-blog-card .trm-card-descr > .trm-divider {
+  display: none;
+}
+
+/* About page — first heading sits flush at the top of the card */
+.page-about .trm-publication > h1:first-child {
+  margin-top: 0;
+}
+
+/* Banner breadcrumb "current page" span (e.g. "index.html" on home) — render at full
+   opacity with a normal cursor, instead of the theme's faded not-allowed look */
+.trm-banner .trm-banner-content .trm-banner-text .trm-breadcrumbs li span {
+  opacity: 1;
+  cursor: default;
+}
