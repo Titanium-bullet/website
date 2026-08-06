@@ -35,3 +35,7 @@ This blog is my lab notebook. Expect deep dives into the things I'm actually bui
 - **Email:** crh0618033@gmail.com
 
 Feel free to open an issue or drop me a line.
+
+## About Titanium Note (this website)
+
+This site is a static blog built with **[Hexo](https://hexo.io/)** and the **hexo-theme-async** theme. Posts are written in Markdown and compiled to flat HTML — no server runtime, no database. Styles are authored in Less, and the theme brings a few client-side touches like swup page transitions and a typed-text sidebar. It deploys to GitHub Pages via `hexo-deployer-git`, and the source lives at [Titanium-bullet/titanium-bullet.github.io](https://github.com/Titanium-bullet/titanium-bullet.github.io). Content is licensed under **CC BY-NC-SA**.

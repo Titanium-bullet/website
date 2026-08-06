@@ -127,7 +127,7 @@ banner:
     position: center
     fit: cover
   index:
-    banner_title: Titanium Note
+    banner_title: "Ruihua's Project Showcase"
     banner_text: Data Science × Web Dev
   archive:
     banner_title: Archives
